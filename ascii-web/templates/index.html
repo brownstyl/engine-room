@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ascii-art-web</title>
+
+    <style>
+        body{
+            background-color:dimgray;
+        }
+        h1{
+            text-align: center;
+        }
+        h3{
+            text-align: center;
+        }
+        textarea{
+            height: 150px;
+            width: 400px;
+        }
+        pre{
+            color: rgb(226, 0, 87);
+            width: auto;
+
+        }
+        button{
+            border-radius: 20em;
+            height: 50px;
+            width: 400px;
+            background-color: rgb(112, 10, 236);
+        }
+        
+    </style>
+</head>
+<body>
+    <h1>ASCII-ART-WEB </h1>
+    <h3>GENERATOR</h3><br>
+    <form action="/ascii-art" method="post">
+        <label for="input"><b><u>ENTER ANY TEXT YOU WANT TO RENDER BELOW...</u></b></label><br><br>
+        <textarea name="input" id="input" placeholder="enter a valid text here..." required></textarea>
+        <br><br>
+
+        <label for="chose your font"> Select Your Preferred Banner</label>
+        <br><br>
+
+
+        <input type="radio" id="standard" name="select-banner" value="standard.txt"  >
+        <label for="standard">Standard</label>
+
+         <input type="radio" id="shadow" name="select-banner" value="shadow.txt">
+        <label for="shadow">Shadow</label>
+
+         <input type="radio" id="thinkertoy" name="select-banner" value="thinkertoy.txt">
+        <label for="thinkertoy">Thinkertoy</label>
+        <br><br>
+
+        <button type="submit">submit</button>
+        <hr>
+        <hr>
+
+    </form>
+
+    {{if .Art}}
+
+    <pre><b>{{.Art}}</b></pre>
+    {{else}}
+
+    {{end}}   
+</body>
+</html>

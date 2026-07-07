@@ -1,0 +1,102 @@
+/* 1. The Canvas: Setting up clean colors and fonts */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #000c09; /* Apple-style light gray background */
+    color: #1d1d1f;            /* Dark charcoal text, easier on the eyes than pure black */
+    margin: 0;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;       /* Centers everything on the screen */
+}
+
+/* 2. Typography: Making the text pop */
+h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+p {
+    font-size: 1.1rem;
+    color: #ecebea; /* Soft gray for descriptions */
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+h2 {
+    color: #00f7ff;
+    font-size: 1.8rem;
+    margin-top: 20px;
+    border-bottom: 2px solid #ff0000;
+    padding-bottom: 10px;
+    width: 100%;
+    max-width: 900px;
+}
+
+/* 3. The Grid Layout: Putting your phones side-by-side */
+ul {
+    list-style: none; /* Removes the ugly bullet points */
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;      /* If the screen is too small (like a phone), they will wrap to the next row */
+    gap: 30px;            /* Adds uniform space between each phone card */
+    justify-content: center;
+    max-width: 1000px;
+    width: 100%;
+}
+
+/* 4. The Product Cards: Giving each phone its own clean container */
+ul > li {
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    text-align: center;
+    width: 100%; /* Keeps the title centered above the card details */
+}
+
+/* Target your class names (iphone11, iphone12, iphone13) */
+.iphone11, .iphone12, .iphone13 {
+    color: blueviolet;
+    background-color: #d1a208;
+    border-radius: 18px; /* Smooth rounded corners */
+    padding: 20px;
+    box-shadow: 0 4px 20px rgba(139, 255, 6, 0.05); /* Soft premium shadow */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.2s ease; /* Smooth hover effect physics */
+    width: 280px; /* Forces all cards to be the exact same width */
+}
+
+/* Make the cards bounce slightly when you hover over them */
+.iphone11:hover, .iphone12:hover, .iphone13:hover {
+    transform: translateY(-5px);
+}
+
+/* Make images look uniform inside the cards */
+img {
+    max-width: 100%;
+    height: 200px;      /* Forces all images to a standard height so your grid lines up */
+    object-fit: contain; /* Prevents the pictures from stretching weirdly */
+    margin: 15px 0;
+}
+
+/* 5. The "Buy" Buttons */
+a {
+    display: inline-block;
+    background-color: #0071e3; /* Premium Apple Blue */
+    color: #ffffff;
+    text-decoration: none;     /* Removes the underline */
+    padding: 10px 24px;
+    border-radius: 20px;       /* Pill-shaped button */
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: background-color 0.2s ease;
+}
+
+a:hover {
+    background-color: #e7420fd0; /* Brighter blue when hovered */
+}

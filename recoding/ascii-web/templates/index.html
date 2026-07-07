@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ascii-art</title>
+</head>
+<body>
+
+    <h2>Ascii-Art-Web <br>==Generator==</h2>
+    <br>
+    <form action="/ascii-art" method="post">
+        <label for="text"> Input a Text To Be Generated Below</label><br><br>
+        <textarea name="input" id="text" placeholder="input a valid text here..."></textarea>
+        <br>
+        <br>
+        <label for="banner">Select Banner Style</label>
+        <br><br>
+
+        <input type="radio" id="standard" name="banner-selector" value="standard.txt" checked>
+        <label for="standard">Standard</label>
+
+        <input type="radio" id="shadow" name="banner-selector" value="shadow.txt">
+        <label for="shadow">Shadow</label>
+
+        <input type="radio" id="Thinkertoy" name="banner-selector" value="thinkertoy.txt">
+        <label for="Thinkertoy">Thinkertoy</label>
+        <br><br>
+
+        <button type="submit">Submit</button>
+
+        <hr>
+        <hr>
+    </form>
+
+    {{if .Result}}
+        <pre>{{.Result}}</pre>
+        
+        <h3>Switch Banner</h3>
+        <a href="/asciiswitch?text={{.Text}}&banner=standard.txt">Standard</a>
+        <br>
+
+        <a href="/asciiswitch?text={{.Text}}&banner=shadow.txt">Shadow</a>
+        <br>
+
+        <a href="/asciiswitch?text={{.Text}}&banner=thinkertoy.txt">Thinkertoy</a>
+
+
+        {{else}}
+        <h4>Result will appear below</h4>
+
+        {{end}}
+        <hr>
+        <hr>
+</body>
+</html>

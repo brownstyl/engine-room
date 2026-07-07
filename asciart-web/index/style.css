@@ -1,0 +1,21 @@
+body{
+    background-color: rgb(1, 10, 59);
+}
+.header{
+    margin-top: 50px;
+    text-align: center;
+    color: antiquewhite;
+   border: 5px;
+   border-style: solid;
+   border-left: 3px;
+   border-right: 3px;
+}
+
+p {
+    text-align: center;
+    color: beige;
+    text-decoration-thickness: 20px;
+}
+.enter-text{
+    size: 500em;
+}
